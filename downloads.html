@@ -10,57 +10,169 @@
   <link rel="stylesheet" href="assets/cartography-extra.css">
 </head>
 <body>
-  <header><nav aria-label="Navegación principal"><a class="brand" href="index.html">◈ ONSURVIVENCE</a><div class="links"><a href="index.html">Inicio</a><a href="downloads.html" aria-current="page">Descargas</a><a href="privacy.html">Privacidad</a><a href="terms.html">Condiciones</a><a href="support.html">Soporte</a></div></nav></header>
+  <header>
+    <nav aria-label="Navegación principal">
+      <a class="brand" href="index.html">◈ ONSURVIVENCE</a>
+      <div class="links">
+        <a href="index.html">Inicio</a>
+        <a href="downloads.html" aria-current="page">Descargas</a>
+        <a href="privacy.html">Privacidad</a>
+        <a href="terms.html">Condiciones</a>
+        <a href="support.html">Soporte</a>
+      </div>
+    </nav>
+  </header>
+
   <main>
     <p class="kicker">Cartografía oficial · Sin conexión</p>
     <h1>Mapas para llevar<br>contigo.</h1>
-    <p class="lead">Descarga los mapas por país y utilízalos en ONSURVIVENCE cuando no tengas conexión. La descarga de mapas es independiente de la instalación de la aplicación.</p>
-    <p class="warning">Necesitarás espacio libre adicional durante la descarga y la instalación. Se recomienda una conexión WiFi. La disponibilidad de mapas no garantiza cobertura de todos los territorios de un país.</p>
+    <p class="lead">
+      Descarga los mapas por país y utilízalos en ONSURVIVENCE cuando no
+      tengas conexión. La descarga de mapas es independiente de la
+      instalación de la aplicación.
+    </p>
+    <p class="warning">
+      Necesitarás espacio libre adicional durante la descarga y la instalación.
+      Se recomienda una conexión Wi‑Fi. La disponibilidad de mapas no garantiza
+      cobertura de todos los territorios de un país.
+    </p>
+
     <section aria-labelledby="mapas-titulo">
       <h2 id="mapas-titulo">Países disponibles</h2>
-      <div id="maps-list" class="downloads-list" aria-live="polite"><div class="panel">Cargando catálogo de mapas…</div></div>
-      <p class="small-muted">Los mapas incluyen información de <a href="https://www.openstreetmap.org/copyright" rel="noopener noreferrer" target="_blank">OpenStreetMap</a> y el esquema de <a href="https://openmaptiles.org/" rel="noopener noreferrer" target="_blank">OpenMapTiles</a>. Consulta sus condiciones de atribución y redistribución.</p>
+      <div id="maps-list" class="downloads-list" aria-live="polite">
+        <div class="panel">Cargando catálogo de mapas…</div>
+      </div>
+      <p class="small-muted">
+        Los mapas incluyen información de
+        <a href="https://www.openstreetmap.org/copyright"
+           target="_blank" rel="noopener noreferrer">OpenStreetMap</a>
+        y el esquema de
+        <a href="https://openmaptiles.org/"
+           target="_blank" rel="noopener noreferrer">OpenMapTiles</a>.
+        Consulta sus condiciones de atribución y redistribución.
+      </p>
     </section>
+
     <section aria-labelledby="recursos-titulo">
-      <h2 id="recursos-titulo">Recursos cartográficos</h2>
-<p>Descarga Noto Sans Regular (0-255.pbf, 76,6 KB) para mostrar los nombres
-   de las calles del mapa de España. En la app, abre Mapa y GPS,
-   pulsa «Importar fuentes PBF» y selecciona el archivo en Descargas.</p>
-<a class="button"
-   href="https://demotiles.maplibre.org/font/Noto%20Sans%20Regular/0-255.pbf">
-  Descargar fuentes PBF
-</a>
-<p>Archivo de glifos servido por MapLibre. Incluye los rangos Basic Latin
-   y Latin-1 Supplement.</p>      <a class="button" href="https://github.com/survivalsharker-droid/onsurvivence-web/releases/tag/cartography-v1.0.0" target="_blank" rel="noopener noreferrer">Ver publicación técnica</a>
+      <h2 id="recursos-titulo">Fuentes para los mapas</h2>
+      <div class="downloads-list">
+        <article class="panel download-card">
+          <div class="download-information">
+            <div class="download-title">
+              <h3>Nombres de calles y localidades</h3>
+            </div>
+            <p>Noto Sans Regular · <code>0-255.pbf</code> · 76,6 KB</p>
+            <p class="small-muted">
+              En la app, abre <strong>Mapa y GPS</strong>, pulsa
+              <strong>Importar fuentes PBF</strong> y selecciona el archivo
+              en Descargas.
+            </p>
+            <details>
+              <summary>Verificación SHA-256</summary>
+              <code class="hash">ef1f38a3f1978591e846e9eaddf8a54f7047f546fc6aaed7872cc53151a5de78</code>
+            </details>
+          </div>
+          <a class="button download-action"
+             href="https://demotiles.maplibre.org/font/Noto%20Sans%20Regular/0-255.pbf">
+            Descargar fuentes PBF
+          </a>
+        </article>
+      </div>
+      <p class="small-muted">
+        Glifos de Noto Sans Regular servidos por MapLibre.
+      </p>
     </section>
-    <section aria-labelledby="integridad-titulo"><h2 id="integridad-titulo">Descarga segura</h2><p>El catálogo incluye el tamaño exacto y el hash SHA-256 de cada mapa. ONSURVIVENCE podrá comprobar estos valores tras implementar su gestor de descargas.</p></section>
+
+    <section aria-labelledby="integridad-titulo">
+      <h2 id="integridad-titulo">Verificar los archivos</h2>
+      <p>
+        Abre «Verificación SHA-256» en cada tarjeta para comparar la suma
+        del archivo descargado con la publicada.
+      </p>
+      <p>
+        <a href="https://github.com/survivalsharker-droid/onsurvivence-web/releases/tag/cartography-v1.0.0"
+           target="_blank" rel="noopener noreferrer">
+          Ver publicación técnica de cartografía en GitHub
+        </a>
+      </p>
+    </section>
   </main>
-  <footer>© 2026 ONSURVIVENCE · Proyecto en desarrollo<p><a href="index.html">Inicio</a><a href="downloads.html">Descargas</a><a href="privacy.html">Privacidad</a><a href="terms.html">Condiciones</a><a href="support.html">Soporte</a></p></footer>
-<script>
-  const list = document.querySelector('#maps-list');
-  const formatBytes = n => new Intl.NumberFormat('es-ES', { maximumFractionDigits: 2 }).format(n / 1e9) + ' GB';
-  const el = (tag, className, text) => {const e=document.createElement(tag); if(className) e.className=className; if(text!=null) e.textContent=text; return e;};
-  fetch('maps_catalog.json', {cache:'no-cache'})
-    .then(r => {if(!r.ok) throw new Error('Catálogo no disponible'); return r.json();})
-    .then(data => {
-      list.replaceChildren();
-      const maps = (data.maps || []).filter(m => m.status === 'available');
-      if(!maps.length){list.append(el('div','panel','Todavía no hay mapas disponibles.'));return;}
-      for(const m of maps){
-        const card=el('article','panel download-card');
-        const info=el('div','download-information');
-        const header=el('div','download-title'); header.append(el('span','flag',m.flag || '🗺️'),el('h3','',m.country_name));
-        info.append(header,el('p','',`Mapa vectorial · Versión ${m.version} · ${formatBytes(m.size_bytes)} · Zoom ${m.min_zoom}–${m.max_zoom}`));
-        if(m.coverage_note) info.append(el('p','small-muted',m.coverage_note));
-        const details=el('details','');details.append(el('summary','','Verificación SHA-256'));
-        const hash=el('code','hash',m.sha256);details.append(hash);info.append(details);
-        const action=el('a','button download-action','Descargar mapa');
-        action.href=m.download_url;action.rel='noopener noreferrer';action.target='_blank';
-        action.setAttribute('aria-label',`Descargar mapa de ${m.country_name}`);
-        card.append(info,action);list.append(card);
-      }
-    })
-    .catch(() => list.replaceChildren(el('div','panel','No se ha podido cargar el catálogo. Puedes acceder a los archivos desde la publicación técnica de GitHub.')));
-</script>
+
+  <footer>
+    © 2026 ONSURVIVENCE · Proyecto en desarrollo
+    <p>
+      <a href="index.html">Inicio</a>
+      <a href="privacy.html">Privacidad</a>
+      <a href="terms.html">Condiciones</a>
+      <a href="support.html">Soporte</a>
+    </p>
+  </footer>
+
+  <script>
+    const list = document.querySelector('#maps-list');
+    const formatBytes = bytes =>
+      `${new Intl.NumberFormat('es-ES', { maximumFractionDigits: 2 }).format(bytes / 1e9)} GB`;
+
+    const element = (tag, className, text) => {
+      const node = document.createElement(tag);
+      if (className) node.className = className;
+      if (text != null) node.textContent = text;
+      return node;
+    };
+
+    fetch('maps_catalog.json', { cache: 'no-cache' })
+      .then(response => {
+        if (!response.ok) throw new Error('Catálogo no disponible');
+        return response.json();
+      })
+      .then(data => {
+        list.replaceChildren();
+        const maps = (data.maps || []).filter(map => map.status === 'available');
+
+        if (!maps.length) {
+          list.append(element('div', 'panel', 'Todavía no hay mapas disponibles.'));
+          return;
+        }
+
+        for (const map of maps) {
+          const card = element('article', 'panel download-card');
+          const info = element('div', 'download-information');
+          const title = element('div', 'download-title');
+          const flag = element('span', 'flag', map.flag || '🗺️');
+          flag.setAttribute('aria-hidden', 'true');
+          title.append(flag, element('h3', '', map.country_name));
+
+          const metadata = `Mapa vectorial · Versión ${map.version} · ${formatBytes(map.size_bytes)} · Zoom ${map.min_zoom}–${map.max_zoom}`;
+          info.append(title, element('p', '', metadata));
+
+          if (map.coverage_note) {
+            info.append(element('p', 'small-muted', map.coverage_note));
+          }
+
+          const details = element('details');
+          details.append(
+            element('summary', '', 'Verificación SHA-256'),
+            element('code', 'hash', map.sha256)
+          );
+          info.append(details);
+
+          const action = element('a', 'button download-action', 'Descargar mapa');
+          action.href = map.download_url;
+          action.target = '_blank';
+          action.rel = 'noopener noreferrer';
+          action.setAttribute('aria-label', `Descargar mapa de ${map.country_name}`);
+
+          card.append(info, action);
+          list.append(card);
+        }
+      })
+      .catch(() => {
+        list.replaceChildren(element(
+          'div',
+          'panel',
+          'No se ha podido cargar el catálogo. Puedes acceder a los archivos desde la publicación técnica de GitHub.'
+        ));
+      });
+  </script>
 </body>
 </html>
