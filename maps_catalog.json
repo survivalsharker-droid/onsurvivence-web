@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "updated_at": "2026-12-02",
+  "attribution": [
+    {"name": "OpenStreetMap contributors", "url": "https://www.openstreetmap.org/copyright"},
+    {"name": "OpenMapTiles", "url": "https://openmaptiles.org/"}
+  ],
+  "maps": [
+    {
+      "id": "es-base-v1",
+      "country_code": "ES",
+      "country_name": "España",
+      "flag": "🇪🇸",
+      "version": "1.0.0",
+      "status": "available",
+      "file_name": "onsurvivence-map-es-v1.0.0.mbtiles",
+      "format": "mbtiles",
+      "tile_type": "vector",
+      "schema": "OpenMapTiles 3.16.0",
+      "min_zoom": 5,
+      "max_zoom": 14,
+      "bounds": [-9.77901, 35.15415, 5.09853, 44.14855],
+      "center": [-2.34024, 39.65135, 5],
+      "coverage_note": "Península, Baleares y otras zonas dentro del área de cobertura; Canarias no incluido.",
+      "osm_data_timestamp": "2026-11-23T21:21:17Z",
+      "size_bytes": 1410375680,
+      "sha256": "1e75c09d139ec5fd346b8959fbd1733f146afd25d2f5a1ac62e3f7028b7beda2",
+      "download_url": "https://github.com/survivalsharker-droid/onsurvivence-web/releases/download/cartography-v1.0.0/onsurvivence-map-es-v1.0.0.mbtiles",
+      "release_url": "https://github.com/survivalsharker-droid/onsurvivence-web/releases/tag/cartography-v1.0.0",
+      "attribution": "© OpenMapTiles © OpenStreetMap contributors"
+    }
+  ],
+  "resources": [
+    {
+      "id": "glyphs-range-0-255-v1",
+      "name": "Fuentes cartográficas (rango 0–255)",
+      "version": "1.0.0",
+      "status": "license_review_pending",
+      "file_name": "0-255.pbf",
+      "size_bytes": 76580,
+      "sha256": "ef1f38a3f1978591e846e9eaddf8a54f7047f546fc6aaed7872cc53151a5de78",
+      "download_url": "https://github.com/survivalsharker-droid/onsurvivence-web/releases/download/cartography-v1.0.0/0-255.pbf",
+      "notes": "Recurso parcial de glifos; requiere verificar familia tipográfica, licencia y rangos adicionales antes de automatizar la instalación."
+    }
+  ]
+}
